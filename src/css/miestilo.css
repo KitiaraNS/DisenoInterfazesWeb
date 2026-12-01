@@ -11906,9 +11906,6 @@ header h1, header .h1 {
 }
 
 @media (max-width: 767.98px) {
-  .card img {
-    display: none;
-  }
   .card-body {
     text-align: center;
     padding: 1.5rem;

@@ -23,9 +23,6 @@
 }
 
 @include mobile {
-    .card img {
-        display: none;
-    }
 
     .card-body {
         text-align: center;

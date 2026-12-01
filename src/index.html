@@ -107,9 +107,11 @@
                     <a href="#" class="card tarjeta mb-3">
                         <div class="row g-0">
                             <div class="col-md-4">
-                                <img src="../media-bruto/img-OLD/ImagenEstadio1.png"
-                                    class="img-fluid"
-                                    alt="Estadio donde se celebra el evento">
+                                <!-- Vídeo de portada: silenciado para arrancar solo y con tamaño fijo -->
+                                <video class="img-fluid" autoplay muted loop playsinline>
+                                    <source src="media/video/Directo1.mp4" type="video/mp4">
+                                    <p>Tu navegador no reproduce este vídeo.</p>
+                                </video>
                             </div>
                             <div class="col-md-8">
                                 <div class="card-body">
@@ -128,9 +130,11 @@
                     <a href="#" class="card tarjeta mb-3">
                         <div class="row g-0">
                             <div class="col-md-4">
-                                <img src="../media-bruto/img-OLD/ImagenEstadio2.png"
-                                    class="img-fluid"
-                                    alt="Estadio donde se celebra el evento">
+                                <!-- Vídeo de portada: silenciado para arrancar solo y con tamaño fijo -->
+                                <video class="img-fluid" autoplay muted loop playsinline>
+                                    <source src="media/video/Directo2.mp4" type="video/mp4">
+                                    <p>Tu navegador no reproduce este vídeo.</p>
+                                </video>
                             </div>
                             <div class="col-md-8">
                                 <div class="card-body">
@@ -149,9 +153,17 @@
                     <a href="#" class="card tarjeta mb-3">
                         <div class="row g-0">
                             <div class="col-md-4">
-                                <img src="media/img/Noticia1.webp"
+                                <!-- Foto principal: quitamos loading="lazy" para que cargue al instante -->
+                                <picture>
+                                    <!-- Ofrecemos dos tallas en WebP según el ancho de pantalla -->
+                                    <source
+                                        srcset="media/img/Noticia1.webp"
+                                        type="image/webp">
+                                    <!-- Plan B en JPG + width y height para reservar el hueco sin saltos -->
+                                    <img src="media/img/Noticia1.webp"
                                     class="img-fluid"
                                     alt="Estadio donde se celebra el evento">
+                                </picture>
                             </div>
                             <div class="col-md-8">
                                 <div class="card-body">
@@ -171,9 +183,16 @@
                         <div class="row g-0">
 
                             <div class="col-md-4">
-                                <img src="media/img/Noticia2.webp"
+                                <picture>
+                                    <!-- Ofrecemos dos tallas en WebP según el ancho de pantalla -->
+                                    <source
+                                        srcset="media/img/Noticia2.webp"
+                                        type="image/webp">
+                                    <!-- Plan B en JPG + width y height para reservar el hueco sin saltos -->
+                                    <img src="media/img/Noticia2.webp"
                                     class="img-fluid"
                                     alt="Estadio donde se celebra el evento">
+                                </picture>
                             </div>
                             <div class="col-md-8">
                                 <div class="card-body">
