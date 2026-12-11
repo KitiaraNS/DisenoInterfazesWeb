@@ -25,7 +25,16 @@
 
         <h1 class="row">
             <a href="index.html" class="tituloHead sonido">
-                <img class="col-12" src="media/img/Inicio.webp" alt="Imagen principal de inicio">
+                <picture>
+                                    <!-- Ofrecemos dos tallas en WebP según el ancho de pantalla -->
+                                    <source
+                                        srcset="media/img/Inicio.webp"
+                                        type="image/webp">
+                                    <!-- Plan B en JPG-->
+                                    <img src="media-bruto/img/Inicio.jpg"
+                                    class="img-fluid col-12"
+                                    alt="Imagen principal de inicio">
+                </picture>
                 <span>Inicio</span>
             </a>
         </h1>
@@ -160,7 +169,7 @@
                                         srcset="media/img/Noticia1.webp"
                                         type="image/webp">
                                     <!-- Plan B en JPG-->
-                                    <img src="media/img/Noticia1.webp"
+                                    <img src="media-bruto/img/Noticia1.jpg"
                                     class="img-fluid"
                                     alt="Estadio donde se celebra el evento">
                                 </picture>
@@ -189,7 +198,7 @@
                                         srcset="media/img/Noticia2.webp"
                                         type="image/webp">
                                     <!-- Plan B en JPG-->
-                                    <img src="media/img/Noticia2.webp"
+                                    <img src="media-bruto/img/Noticia2.jpg"
                                     class="img-fluid"
                                     alt="Estadio donde se celebra el evento">
                                 </picture>
